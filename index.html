@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Varela+Round&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>smart watch</title>
+</head>
+<body>
+    <header class="header">
+        <div class="glass-container">
+            <div class="navbar-logo">
+            <h1>Logo.</h1>
+            <nav class="navbar">
+                <a href="">Home</a>
+                <a href="">About</a>
+                <a href="">Prouduct</a>
+                <a href="">Contact</a>
+            </nav>
+            <div class="icons-menu">
+            <div class="icons">
+            <a href=""><i class="fa-solid fa-basket-shopping"></i></a>
+            <a href=""><i class="fa-regular fa-user"></i></a>
+            </div>
+
+            <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+         </div></div>
+        </div>
+
+        <div class="content">
+            <div class="text">
+                <h1>smart watch</h1>
+                <p>Track your health, stay connected, <br>
+                and look stylish with the ultimate smartwatch experience.</p>
+                <button class="cta">Shop Now</button>
+            </div>
+            <div class="image">
+                <img src="images/apple watch.png" alt="smart watch">
+            </div>
+        </div>
+        </div>
+    </header>
+
+        <section class="features-section">
+            <div class="features">
+                
+                <div class="feature-item">
+                <i class="fa-solid fa-heart"></i>
+                <h3>24/7 Heart Rate</h3>
+                <p>Monitor your heart around the clock</p>
+                </div>
+
+                <div class="feature-item">
+                <i class="fa-solid fa-bell"></i>
+                <h3>Smart Notifications</h3>
+                <p>Stay updated with calls & messages</p>
+                </div>
+
+                <div class="feature-item">
+                <i class="fa-solid fa-water"></i>
+                <h3>Water Resistant</h3>
+                <p>Up to 50 meters, swim-friendly</p>
+                </div>
+                <div class="feature-item">
+                <i class="fa-solid fa-battery-full"></i>
+                <h3>Long Battery Life</h3>
+                <p>Up to 7 days on a single charge</p>
+                </div>
+                <div class="feature-item">
+                <i class="fa-solid fa-person-running"></i>
+                <h3>Fitness Tracking</h3>
+                <p>Track steps, calories & workouts</p>
+                </div>
+                <div class="feature-item">
+                <i class="fa-solid fa-moon"></i>
+                <h3>Sleep Monitoring</h3>
+                <p>Improve your sleep quality</p>
+                </div>
+            </div>
+        </section>
+
+<section class="products-section">
+  <h2>Our Products</h2>
+  <div class="products-grid">
+    <div class="product-card">
+      <img src="images/smart watch 1.png" alt="Product 1">
+      <h3>Smart Watch Series 1</h3>
+      <p>$199</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="images/smart watch 1.png" alt="Product 2">
+      <h3>Smart Watch Series 2</h3>
+      <p>$249</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+    <div class="product-card">
+      <img src="images/smart watch 3.png" alt="Product 3">
+      <h3>Smart Watch Series 3</h3>
+      <p>$299</p>
+      <button class="buy-btn">Buy Now</button>
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer">
+  <div class="footer-content">
+    <h3>Logo.</h3>
+    <ul class="footer-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">About</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="social-icons">
+      <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="#"><i class="fa-brands fa-twitter"></i></a>
+      <a href="#"><i class="fa-brands fa-instagram"></i></a>
+    </div>
+    <p>© 2025 Smart Watch. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+<script>
+  const menuToggle = document.querySelector('.menu-toggle');
+  const navbar = document.querySelector('.navbar');
+
+  menuToggle.addEventListener('click', () => {
+    navbar.classList.toggle('active');
+  });
+</script>
+
+</html>
